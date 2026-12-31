@@ -1,0 +1,8 @@
+{
+  "name": "application-de-test",
+  "version": "1.0.0",
+  "description": "Vérification formelle des propositions de modules avec validation automatisée",
+  "author": "Ines Draoui",
+  "private": true,
+  "scripts": { "test": "node tests/lancer.js" }
+}
